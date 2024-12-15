@@ -8,7 +8,7 @@ Recorreremos à utilização de diagramas e requisitos para orientar a construç
 
 ### Requisitos de utilizador e requisitos de sistema
 
-> * O sistema deve permitir que os hóspedes registrem uma avaliação da estadia até 1 mês após o final da estadia.
-1. O sistema deve permitir que os hóspedes registrem avaliações da estadia, garantindo que isso ocorra apenas até 130 dias após o término da estadia.
+> O sistema deve permitir que os hóspedes registrem uma avaliação da estadia até 1 mês após o final da estadia.
+1. O sistema deve permitir que os hóspedes registrem avaliações da estadia, garantindo que isso ocorra apenas até 30 dias após o término da estadia.
 1. O sistema deve armazenar as avaliações em um banco de dados, associando-as ao histórico de estadias do hóspede.
  
