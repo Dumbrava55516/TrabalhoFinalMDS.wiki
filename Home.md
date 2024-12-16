@@ -14,4 +14,5 @@ Recorreremos à utilização de diagramas e requisitos para orientar a construç
  
 ## Diagramas
 
-### 
+### Diagrama de sequência
+
