@@ -3,9 +3,7 @@
 Este trabalho terá como propósito construir um sistema backend de gestão de hotéis.
 Recorreremos à utilização de diagramas e requisitos para orientar a construção do mesmo.
 
-## Especificações
-
-
+# Especificações
 
 ## Requisitos de utilizador e requisitos de sistema
 
