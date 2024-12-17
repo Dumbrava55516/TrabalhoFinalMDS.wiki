@@ -25,4 +25,24 @@ Recorreremos à utilização de diagramas e requisitos para orientar a construç
 
 ### [Diagrama de classes](https://github.com/Dumbrava55516/TrabalhoFinalMDS/blob/main/class%20diagram%20(7).png)
 
+### Relatório
 
+[Relatório.pdf](https://github.com/Dumbrava55516/TrabalhoFinalMDS/blob/162c5e5a15e90631ee414faa08552e721a261570/Relat%C3%B3rio%20MDS%20.pdf)
+
+### Créditos
+
+Discentes: 
+
+Diogo Carapinha 51363
+João Borges 55171
+João Dumbrava 55516
+
+Docente:
+
+Pedro Salgueiro
+
+
+
+***
+
+Universidade de Évora
