@@ -23,4 +23,6 @@ Recorreremos à utilização de diagramas e requisitos para orientar a construç
 
 ### [Diagrama de atividade](https://github.com/Dumbrava55516/TrabalhoFinalMDS/blob/b4f40d8bc5759250a457a5cc1bea15efd5627bd5/activity%20diagram.png)
 
+### [Diagrama de classes](https://github.com/Dumbrava55516/TrabalhoFinalMDS/blob/main/class%20diagram%20(7).png)
+
 
